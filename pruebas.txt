@@ -1,0 +1,13 @@
+1. Prueba 1:
+http://localhost:3000
+ → Muestra el texto "Servidor activo". Es la ruta principal.
+
+ Prueba 2:
+ Ruta: http://localhost:3000/saludo
+ Resultado:
+ El servidor responde con el mensaje "Hola comunidad".
+
+ Prueba 3:
+ Ruta: http://localhost:3000/mensaje/juan
+ Resultado:
+ El servidor recibe el parámetro "Hernan" desde la URL y responde con el mensaje "Saludo Hernan".
