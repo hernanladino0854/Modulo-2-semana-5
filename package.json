@@ -1,0 +1,10 @@
+{
+  "name": "modulo-2-semana-5",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node_modules/.bin/serve . -l 5000"
+  },
+  "devDependencies": {
+    "serve": "^14.2.6"
+  }
+}
